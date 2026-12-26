@@ -40,7 +40,7 @@ I'm a **Flutter Developer** who enjoys turning ideas into clean, responsive, and
 
 ### Open Source Contributions
 
-> **Achievement:** Co-authored a merged fix in [Casama](https://github.com/casama-ai/casama/commit/1f8cc8f866aa47ff682851f37b7e57a1a32fa57f) that treats `172.16–31.x` private-network addresses as local instead of forcing `https://`.
+> **Achievements:** Merged the [Casama Dart SDK sample README](https://github.com/casama-ai/casama/pull/14) in Casama and co-authored a merged fix in [Casama](https://github.com/casama-ai/casama/commit/1f8cc8f866aa47ff682851f37b7e57a1a32fa57f) that treats `172.16–31.x` private-network addresses as local instead of forcing `https://`.
 
 <!-- OSC:START -->
 | Project | Contribution | Status |
