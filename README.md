@@ -49,6 +49,7 @@ I'm a **Flutter Developer** who enjoys turning ideas into clean, responsive, and
 | **[Meilisearch Dart](https://github.com/meilisearch/meilisearch-dart)** | [#522 — Add support for the searchCutoffMs setting](https://github.com/meilisearch/meilisearch-dart/pull/522) | Open PR |
 | **[Zulip Flutter](https://github.com/zulip/zulip-flutter)** | [#2557 — api: Make lib/api usable from plain Dart.](https://github.com/zulip/zulip-flutter/pull/2557) | Open PR |
 | **[Open Food Facts Smooth App](https://github.com/openfoodfacts/smooth-app)** | [#8239 — feat: handle /editor deep link for own products](https://github.com/openfoodfacts/smooth-app/pull/8239) | Open PR |
+| **[Casama](https://github.com/casama-ai/casama)** | [#14 — docs: add README for examples/sdk_sample](https://github.com/casama-ai/casama/pull/14) | Merged |
 <!-- OSC:END -->
 
 ---
