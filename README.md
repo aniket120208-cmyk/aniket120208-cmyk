@@ -40,11 +40,14 @@ I'm a **Flutter Developer** who enjoys turning ideas into clean, responsive, and
 
 ### Open Source Contributions
 
-| Project | Contribution |
-| :--- | :--- |
-| **[Meilisearch Dart](https://github.com/meilisearch/meilisearch-dart)** | Search API support for [`searchCutoffMs`](https://github.com/meilisearch/meilisearch-dart/pull/522) settings and [dynamic search rule preview](https://github.com/meilisearch/meilisearch-dart/pull/523) (`inlineRule` + response metadata) |
-| **[Zulip Flutter](https://github.com/zulip/zulip-flutter)** | [Making `lib/api` usable from plain Dart](https://github.com/zulip/zulip-flutter/pull/2557) |
-| **[Open Food Facts Smooth App](https://github.com/openfoodfacts/smooth-app)** | [Handling the `/editor` deep link for own products](https://github.com/openfoodfacts/smooth-app/pull/8239) |
+> **Achievement:** Co-authored a merged fix in [Casama](https://github.com/casama-ai/casama/commit/1f8cc8f866aa47ff682851f37b7e57a1a32fa57f) that treats `172.16–31.x` private-network addresses as local instead of forcing `https://`.
+
+| Project | Contribution | Status |
+| :--- | :--- | :--- |
+| **[Meilisearch Dart](https://github.com/meilisearch/meilisearch-dart)** | Added [`searchCutoffMs`](https://github.com/meilisearch/meilisearch-dart/pull/522) index setting support | Open PR |
+| **[Meilisearch Dart](https://github.com/meilisearch/meilisearch-dart)** | Added [dynamic search rule preview](https://github.com/meilisearch/meilisearch-dart/pull/523) (`inlineRule` + response metadata) | Open PR |
+| **[Zulip Flutter](https://github.com/zulip/zulip-flutter)** | [Made `lib/api` usable from plain Dart](https://github.com/zulip/zulip-flutter/pull/2557) | Open PR |
+| **[Open Food Facts Smooth App](https://github.com/openfoodfacts/smooth-app)** | [Handled the `/editor` deep link for own products](https://github.com/openfoodfacts/smooth-app/pull/8239) | Open PR |
 
 ---
 
