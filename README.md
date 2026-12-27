@@ -45,6 +45,7 @@ I'm a **Flutter Developer** who enjoys turning ideas into clean, responsive, and
 <!-- OSC:START -->
 | Project | Contribution | Status |
 | :--- | :--- | :--- |
+| **[dart-lang/tools](https://github.com/dart-lang/tools)** | [#3015 — [oauth2] Read the current time through package:clock](https://github.com/dart-lang/tools/pull/3015) | Open PR |
 | **[Meilisearch Dart](https://github.com/meilisearch/meilisearch-dart)** | [#523 — Add support for dynamic search rule preview](https://github.com/meilisearch/meilisearch-dart/pull/523) | Open PR |
 | **[Meilisearch Dart](https://github.com/meilisearch/meilisearch-dart)** | [#522 — Add support for the searchCutoffMs setting](https://github.com/meilisearch/meilisearch-dart/pull/522) | Open PR |
 | **[Zulip Flutter](https://github.com/zulip/zulip-flutter)** | [#2557 — api: Make lib/api usable from plain Dart.](https://github.com/zulip/zulip-flutter/pull/2557) | Open PR |
