@@ -45,12 +45,12 @@ I'm a **Flutter Developer** who enjoys turning ideas into clean, responsive, and
 <!-- OSC:START -->
 | Project | Contribution | Status |
 | :--- | :--- | :--- |
-| **[AOSSIE-Org/OpenVerifiableLLM](https://github.com/AOSSIE-Org/OpenVerifiableLLM)** | [#541 — fix(simple): add help text for CLI arguments](https://github.com/AOSSIE-Org/OpenVerifiableLLM/pull/541) | Open PR |
 | **[dart-lang/tools](https://github.com/dart-lang/tools)** | [#3015 — [oauth2] Read the current time through package:clock](https://github.com/dart-lang/tools/pull/3015) | Open PR |
 | **[Meilisearch Dart](https://github.com/meilisearch/meilisearch-dart)** | [#523 — Add support for dynamic search rule preview](https://github.com/meilisearch/meilisearch-dart/pull/523) | Open PR |
 | **[Meilisearch Dart](https://github.com/meilisearch/meilisearch-dart)** | [#522 — Add support for the searchCutoffMs setting](https://github.com/meilisearch/meilisearch-dart/pull/522) | Open PR |
 | **[Zulip Flutter](https://github.com/zulip/zulip-flutter)** | [#2557 — api: Make lib/api usable from plain Dart.](https://github.com/zulip/zulip-flutter/pull/2557) | Open PR |
 | **[Open Food Facts Smooth App](https://github.com/openfoodfacts/smooth-app)** | [#8239 — feat: handle /editor deep link for own products](https://github.com/openfoodfacts/smooth-app/pull/8239) | Open PR |
+| **[AOSSIE-Org/OpenVerifiableLLM](https://github.com/AOSSIE-Org/OpenVerifiableLLM)** | [#541 — fix(simple): add help text for CLI arguments](https://github.com/AOSSIE-Org/OpenVerifiableLLM/pull/541) | Merged |
 | **[Casama](https://github.com/casama-ai/casama)** | [#14 — docs: add README for examples/sdk_sample](https://github.com/casama-ai/casama/pull/14) | Merged |
 <!-- OSC:END -->
 
