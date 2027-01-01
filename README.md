@@ -45,6 +45,7 @@ I'm a **Flutter Developer** who enjoys turning ideas into clean, responsive, and
 <!-- OSC:START -->
 | Project | Contribution | Status |
 | :--- | :--- | :--- |
+| **[lichess-org/mobile](https://github.com/lichess-org/mobile)** | [#4284 — Improve display of hints in studies](https://github.com/lichess-org/mobile/pull/4284) | Open PR |
 | **[Casama](https://github.com/casama-ai/casama)** | [#16 — test: add tests for fillGalleryInputs](https://github.com/casama-ai/casama/pull/16) | Open PR |
 | **[dart-lang/tools](https://github.com/dart-lang/tools)** | [#3015 — [oauth2] Read the current time through package:clock](https://github.com/dart-lang/tools/pull/3015) | Open PR |
 | **[Meilisearch Dart](https://github.com/meilisearch/meilisearch-dart)** | [#523 — Add support for dynamic search rule preview](https://github.com/meilisearch/meilisearch-dart/pull/523) | Open PR |
